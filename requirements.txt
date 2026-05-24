@@ -1,0 +1,8 @@
+echo folium>=0.14.0> requirements.txt
+echo requests>=2.31.0>> requirements.txt
+echo pandas>=2.0.0>> requirements.txt
+echo numpy>=1.24.0>> requirements.txt
+echo branca>=0.6.0>> requirements.txt
+echo copernicusmarine>=1.0.0>> requirements.txt
+echo xarray>=2023.0.0>> requirements.txt
+echo netCDF4>=1.6.0>> requirements.txt

@@ -1,0 +1,12 @@
+# docker-compose.yml
+version: '3.8'
+services:
+  ocean-dataviz:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - NVIDIA_API_KEY=${NVIDIA_API_KEY}
+    volumes:
+      - ./maps:/app/maps
+    restart: unless-stopped

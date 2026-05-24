@@ -1,0 +1,83 @@
+/* Ocean Intelligence Platform - Custom Styles */
+
+/* Info Panel Enhancements */
+.info-panel {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover effects for layer toggles */
+.layer-toggle {
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    border-width: 1px;
+}
+
+.layer-toggle:hover {
+    background: #f1f3f5;
+    transform: translateX(3px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.layer-toggle.active {
+    background: #e3f2fd;
+    border-color: #2196f3;
+    box-shadow: 0 2px 8px rgba(33, 150, 243, 0.2);
+}
+
+/* Checkbox styling */
+.layer-toggle input[type="checkbox"] {
+    accent-color: #3498db;
+}
+
+/* Legend enhancements */
+.color-legend {
+    background: rgba(248, 249, 250, 0.7);
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.color-bar {
+    box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .info-panel {
+        top: 8px;
+        right: 8px;
+        max-width: 90vw;
+        padding: 12px;
+    }
+    
+    .info-panel h3 {
+        font-size: 1.1rem;
+    }
+    
+    .layer-toggle {
+        padding: 6px;
+        margin: 4px 0;
+    }
+    
+    .layer-toggle label {
+        font-size: 0.9rem;
+    }
+}
+
+/* Animation for legend updates */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.color-bar {
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Loading states */
+.loading {
+    opacity: 0.7;
+    font-style: italic;
+}

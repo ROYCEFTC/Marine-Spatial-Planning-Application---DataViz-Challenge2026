@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-05-22T08:26:52.785351+00:00",
+  "date": "2026-02-15",
+  "datasets": {
+    "chl_daily": {
+      "status": "error",
+      "message": "Some of your subset selection [2026-02-15 00:00:00+00:00, 2026-02-15 00:00:00+00:00] for the time dimension exceed the dataset coordinates [2026-05-03 00:00:00+00:00, 2026-05-20 00:00:00+00:00]"
+    },
+    "spm_monthly": {
+      "status": "success",
+      "file": "C:\\Users\\streaming\\Desktop\\DataVizChallengeV3\\data\\ocean_colour\\spm_2026-02-15.nc",
+      "valid_pixels": 51238,
+      "mean": 0.47977373003959656,
+      "min": 0.20704789459705353,
+      "max": 100.0,
+      "units": "g/m3",
+      "date": "2026-02-15"
+    }
+  }
+}

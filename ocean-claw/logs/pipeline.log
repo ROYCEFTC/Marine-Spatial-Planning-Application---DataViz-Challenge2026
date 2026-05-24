@@ -1,0 +1,162 @@
+2026-05-22 03:45:23,507 [INFO] OCAW Pipeline starting — 2026-05-22T07:45:23.507134 UTC
+2026-05-22 03:45:23,507 [INFO] ==================================================
+2026-05-22 03:45:23,507 [INFO] STEP: Fetch Copernicus Data
+2026-05-22 03:45:23,507 [INFO] ==================================================
+2026-05-22 03:45:23,507 [INFO] Fetching live data from Copernicus Marine Service...
+2026-05-22 03:47:05,849 [INFO] ind Data for South Africa...
+Wind data saved to sa_wind.nc
+
+South African Wind Analysis:
+   Avg Wind Speed: 5.1 m/s
+
+============================================================
+COMPLETE!
+============================================================
+Data summary saved to copernicus_data_summary.json
+
+2026-05-22 03:47:05,850 [INFO] SST: success
+2026-05-22 03:47:05,850 [INFO] Wind: success
+2026-05-22 03:47:05,851 [INFO] Nutrients: success
+2026-05-22 03:47:05,851 [INFO] OK: Fetch Copernicus Data
+2026-05-22 03:47:05,851 [INFO] ==================================================
+2026-05-22 03:47:05,851 [INFO] STEP: Convert NetCDF to GeoPackage
+2026-05-22 03:47:05,851 [INFO] ==================================================
+2026-05-22 03:47:08,946 [INFO] wind: CSV saved (12800 rows)
+2026-05-22 03:47:47,865 [WARNING] wind: GDAL convert failed, using CSV directly
+2026-05-22 03:47:48,344 [INFO] sst: CSV saved (29161 rows)
+2026-05-22 03:47:51,968 [WARNING] sst: GDAL convert failed, using CSV directly
+2026-05-22 03:47:52,314 [INFO] nutrients: CSV saved (26568 rows)
+2026-05-22 03:47:56,431 [WARNING] nutrients: GDAL convert failed, using CSV directly
+2026-05-22 03:47:56,432 [INFO] OK: Convert NetCDF to GeoPackage
+2026-05-22 03:47:56,432 [INFO] ==================================================
+2026-05-22 03:47:56,432 [INFO] STEP: Run QGIS Styling & Export
+2026-05-22 03:47:56,432 [INFO] ==================================================
+2026-05-22 03:48:00,733 [WARNING] wind: style failed — Command native:setlayerstyle not known!
+
+2026-05-22 03:48:04,189 [WARNING] nutrients: style failed — Command native:setlayerstyle not known!
+
+2026-05-22 03:48:07,748 [WARNING] sst: style failed — Command native:setlayerstyle not known!
+
+2026-05-22 03:48:07,749 [INFO] OK: Run QGIS Styling & Export
+2026-05-22 03:48:07,749 [INFO] ==================================================
+2026-05-22 03:48:07,749 [INFO] STEP: Generate HAB Risk Layer
+2026-05-22 03:48:07,749 [INFO] ==================================================
+2026-05-22 03:48:07,759 [INFO] HAB risk saved: C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\hab\hab_risk_2026-05-22.json
+2026-05-22 03:48:07,759 [INFO] No HAB risk threshold exceeded
+2026-05-22 03:48:07,759 [INFO] OK: Generate HAB Risk Layer
+2026-05-22 03:48:07,760 [INFO] ==================================================
+2026-05-22 03:48:07,760 [INFO] STEP: Update Web Dashboards
+2026-05-22 03:48:07,760 [INFO] ==================================================
+2026-05-22 03:48:07,865 [INFO] Updated: green_ocean_complete.html
+2026-05-22 03:48:07,888 [INFO] Updated: blue_ocean_complete.html
+2026-05-22 03:48:07,920 [INFO] Updated: white_ocean_complete.html
+2026-05-22 03:48:07,921 [INFO] Data summary updated
+2026-05-22 03:48:07,922 [INFO] Web dashboard update complete
+2026-05-22 03:48:07,922 [INFO] OK: Update Web Dashboards
+2026-05-22 03:48:07,922 [INFO] OCAW Pipeline complete — 2026-05-22T07:48:07.922654 UTC
+2026-05-22 03:51:33,301 [INFO] OCAW Pipeline starting — 2026-05-22T07:51:33.301480+00:00 UTC
+2026-05-22 03:51:33,301 [INFO] ==================================================
+2026-05-22 03:51:33,301 [INFO] STEP: Fetch Copernicus Data
+2026-05-22 03:51:33,301 [INFO] ==================================================
+2026-05-22 03:51:33,302 [INFO] Fetching live data from Copernicus Marine Service...
+2026-05-22 03:52:18,781 [INFO] ind Data for South Africa...
+Wind data saved to sa_wind.nc
+
+South African Wind Analysis:
+   Avg Wind Speed: 5.1 m/s
+
+============================================================
+COMPLETE!
+============================================================
+Data summary saved to copernicus_data_summary.json
+
+2026-05-22 03:52:18,782 [INFO] SST: success
+2026-05-22 03:52:18,782 [INFO] Wind: success
+2026-05-22 03:52:18,782 [INFO] Nutrients: success
+2026-05-22 03:52:18,782 [INFO] OK: Fetch Copernicus Data
+2026-05-22 03:52:18,782 [INFO] ==================================================
+2026-05-22 03:52:18,782 [INFO] STEP: Convert NetCDF to GeoPackage
+2026-05-22 03:52:18,782 [INFO] ==================================================
+2026-05-22 03:52:20,428 [INFO] wind: CSV saved (12800 rows)
+2026-05-22 03:52:23,624 [INFO] wind: GeoPackage created C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\wind\wind_2026-05-22.gpkg
+2026-05-22 03:52:23,985 [INFO] sst: CSV saved (29161 rows)
+2026-05-22 03:52:24,979 [INFO] sst: GeoPackage created C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\sst\sst_2026-05-22.gpkg
+2026-05-22 03:52:25,317 [INFO] nutrients: CSV saved (26568 rows)
+2026-05-22 03:52:26,520 [INFO] nutrients: GeoPackage created C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\nutrients\nutrients_2026-05-22.gpkg
+2026-05-22 03:52:26,521 [INFO] OK: Convert NetCDF to GeoPackage
+2026-05-22 03:52:26,521 [INFO] ==================================================
+2026-05-22 03:52:26,521 [INFO] STEP: Run QGIS Styling & Export
+2026-05-22 03:52:26,521 [INFO] ==================================================
+2026-05-22 03:52:40,153 [INFO] wind: style applied
+2026-05-22 03:52:47,157 [INFO] nutrients: style applied
+2026-05-22 03:52:53,590 [INFO] sst: style applied
+2026-05-22 03:52:53,591 [INFO] OK: Run QGIS Styling & Export
+2026-05-22 03:52:53,591 [INFO] ==================================================
+2026-05-22 03:52:53,591 [INFO] STEP: Generate HAB Risk Layer
+2026-05-22 03:52:53,591 [INFO] ==================================================
+2026-05-22 03:52:53,592 [INFO] HAB risk saved: C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\hab\hab_risk_2026-05-22.json
+2026-05-22 03:52:53,592 [INFO] No HAB risk threshold exceeded
+2026-05-22 03:52:53,592 [INFO] OK: Generate HAB Risk Layer
+2026-05-22 03:52:53,593 [INFO] ==================================================
+2026-05-22 03:52:53,593 [INFO] STEP: Update Web Dashboards
+2026-05-22 03:52:53,593 [INFO] ==================================================
+2026-05-22 03:52:53,623 [INFO] Updated: green_ocean_complete.html
+2026-05-22 03:52:53,625 [INFO] Updated: blue_ocean_complete.html
+2026-05-22 03:52:53,626 [INFO] Updated: white_ocean_complete.html
+2026-05-22 03:52:53,627 [INFO] Data summary updated
+2026-05-22 03:52:53,628 [INFO] Web dashboard update complete
+2026-05-22 03:52:53,628 [INFO] OK: Update Web Dashboards
+2026-05-22 03:52:53,628 [INFO] OCAW Pipeline complete — 2026-05-22T07:52:53.628569+00:00 UTC
+2026-05-22 04:09:56,704 [INFO] OCAW Pipeline starting — 2026-05-22T08:09:56.703948+00:00 UTC
+2026-05-22 04:09:56,717 [INFO] ==================================================
+2026-05-22 04:09:56,717 [INFO] STEP: Fetch Copernicus Data
+2026-05-22 04:09:56,717 [INFO] ==================================================
+2026-05-22 04:09:56,717 [INFO] Fetching live data from Copernicus Marine Service...
+2026-05-22 04:10:45,443 [INFO] ind Data for South Africa...
+Wind data saved to sa_wind.nc
+
+South African Wind Analysis:
+   Avg Wind Speed: 5.1 m/s
+
+============================================================
+COMPLETE!
+============================================================
+Data summary saved to copernicus_data_summary.json
+
+2026-05-22 04:10:45,444 [INFO] SST: success
+2026-05-22 04:10:45,444 [INFO] Wind: success
+2026-05-22 04:10:45,444 [INFO] Nutrients: success
+2026-05-22 04:10:45,444 [INFO] OK: Fetch Copernicus Data
+2026-05-22 04:10:45,444 [INFO] ==================================================
+2026-05-22 04:10:45,444 [INFO] STEP: Convert NetCDF to GeoPackage
+2026-05-22 04:10:45,444 [INFO] ==================================================
+2026-05-22 04:10:51,124 [INFO] wind: CSV saved (12800 rows)
+2026-05-22 04:10:57,935 [INFO] wind: GeoPackage created C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\wind\wind_2026-05-22.gpkg
+2026-05-22 04:10:58,386 [INFO] sst: CSV saved (29161 rows)
+2026-05-22 04:11:01,515 [INFO] sst: GeoPackage created C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\sst\sst_2026-05-22.gpkg
+2026-05-22 04:11:01,903 [INFO] nutrients: CSV saved (26568 rows)
+2026-05-22 04:11:04,650 [INFO] nutrients: GeoPackage created C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\nutrients\nutrients_2026-05-22.gpkg
+2026-05-22 04:11:04,652 [INFO] OK: Convert NetCDF to GeoPackage
+2026-05-22 04:11:04,652 [INFO] ==================================================
+2026-05-22 04:11:04,652 [INFO] STEP: Run QGIS Styling & Export
+2026-05-22 04:11:04,652 [INFO] ==================================================
+2026-05-22 04:11:37,389 [INFO] wind: style applied
+2026-05-22 04:11:44,479 [INFO] nutrients: style applied
+2026-05-22 04:11:51,024 [INFO] sst: style applied
+2026-05-22 04:11:51,025 [INFO] OK: Run QGIS Styling & Export
+2026-05-22 04:11:51,025 [INFO] ==================================================
+2026-05-22 04:11:51,025 [INFO] STEP: Generate HAB Risk Layer
+2026-05-22 04:11:51,025 [INFO] ==================================================
+2026-05-22 04:11:51,026 [INFO] HAB risk saved: C:\Users\streaming\Desktop\DataVizChallengeV3\ocean-claw\outputs\hab\hab_risk_2026-05-22.json
+2026-05-22 04:11:51,026 [INFO] No HAB risk threshold exceeded
+2026-05-22 04:11:51,026 [INFO] OK: Generate HAB Risk Layer
+2026-05-22 04:11:51,026 [INFO] ==================================================
+2026-05-22 04:11:51,026 [INFO] STEP: Update Web Dashboards
+2026-05-22 04:11:51,026 [INFO] ==================================================
+2026-05-22 04:11:51,047 [INFO] Updated: green_ocean_complete.html
+2026-05-22 04:11:51,065 [INFO] Updated: blue_ocean_complete.html
+2026-05-22 04:11:51,087 [INFO] Updated: white_ocean_complete.html
+2026-05-22 04:11:51,089 [INFO] Data summary updated
+2026-05-22 04:11:51,091 [INFO] Web dashboard update complete
+2026-05-22 04:11:51,091 [INFO] OK: Update Web Dashboards
+2026-05-22 04:11:51,091 [INFO] OCAW Pipeline complete — 2026-05-22T08:11:51.091316+00:00 UTC

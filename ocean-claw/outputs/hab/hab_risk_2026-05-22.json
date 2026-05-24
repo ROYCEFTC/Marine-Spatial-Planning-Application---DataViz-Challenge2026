@@ -1,0 +1,81 @@
+{
+  "date": "2026-05-22",
+  "overall_risk": 40.8,
+  "alert": false,
+  "zones": [
+    {
+      "zone": "West Coast (Benguela)",
+      "lat": -32,
+      "lon": 18,
+      "risk": 40.0,
+      "factors": [
+        "SST=14.5C (marginal)",
+        "Nitrate=0.8 (low)",
+        "Wind=5.1 m/s (calm)",
+        "Upwelling zone"
+      ],
+      "alert": false
+    },
+    {
+      "zone": "Cape Peninsula",
+      "lat": -34,
+      "lon": 18.5,
+      "risk": 55.0,
+      "factors": [
+        "SST=16.0C (optimal)",
+        "Nitrate=0.8 (low)",
+        "Wind=5.1 m/s (calm)",
+        "Upwelling zone"
+      ],
+      "alert": false
+    },
+    {
+      "zone": "Garden Route",
+      "lat": -34,
+      "lon": 22.5,
+      "risk": 45.0,
+      "factors": [
+        "SST=18.0C (optimal)",
+        "Nitrate=0.8 (low)",
+        "Wind=5.1 m/s (calm)"
+      ],
+      "alert": false
+    },
+    {
+      "zone": "Agulhas Bank",
+      "lat": -36,
+      "lon": 26,
+      "risk": 45.0,
+      "factors": [
+        "SST=20.0C (optimal)",
+        "Nitrate=0.8 (low)",
+        "Wind=5.1 m/s (calm)"
+      ],
+      "alert": false
+    },
+    {
+      "zone": "Durban Coast",
+      "lat": -30,
+      "lon": 31,
+      "risk": 30.0,
+      "factors": [
+        "SST=24.0C (marginal)",
+        "Nitrate=0.8 (low)",
+        "Wind=5.1 m/s (calm)"
+      ],
+      "alert": false
+    },
+    {
+      "zone": "iSimangaliso",
+      "lat": -28,
+      "lon": 32.5,
+      "risk": 30.0,
+      "factors": [
+        "SST=25.0C (marginal)",
+        "Nitrate=0.8 (low)",
+        "Wind=5.1 m/s (calm)"
+      ],
+      "alert": false
+    }
+  ]
+}

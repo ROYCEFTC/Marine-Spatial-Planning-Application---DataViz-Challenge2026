@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+venv_new/
+env/
+.venv/
+
+# Generated files
+*.html
+*.nc
+*.csv
+*.geojson
+*.qml
+
+# API keys
+config.py
+.env
+
+# IDE
+.vscode/
+.idea/
